@@ -4,6 +4,8 @@ A collection of terminal animations that render ASCII and Braille art as
 spinning 3D scenes. They use only the Python standard library and support
 adjusting to the current terminal size.
 
+![Preview of the colored ASCII art](./image-ascii.png)
+
 ## Scripts
 
 - `spin_ascii_card.py` — spins a colored ASCII-art card using ray sampling.
